@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "487665900054",
+    "project_id": "food-dilevery-26ec0",
+    "storage_bucket": "food-dilevery-26ec0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:487665900054:android:ef70ac71e3ffb842af7337",
+        "android_client_info": {
+          "package_name": "com.example.majorra_shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZ0tDY_3hCzSZTYQtYL5VHpxHuD520bhM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:487665900054:android:57f364005e0cbf53af7337",
+        "android_client_info": {
+          "package_name": "com.majorra.application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZ0tDY_3hCzSZTYQtYL5VHpxHuD520bhM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
